@@ -3,16 +3,68 @@
   "items": [
     {
       "slot": 0,
+      "name": "【30% Sale】  【20アバター対応】",
+      "category": "衣装",
+      "avatar": "瑞希対応",
+      "shop": "Overay",
+      "boothUrl": "https://booth.pm/ja/items/9322078",
+      "imageUrl": "https://mizukifanclub.github.io/mizuki-world-data/images/slot_0000.jpg",
+      "sourceImageUrl": "https://booth.pximg.net/c/620x620/028fd57e-6c8f-45ba-8b93-b927dc6b3985/i/9322078/68524046-dce6-44bc-b868-c4f94eb4e121_base_resized.jpg",
+      "imageRevision": "e2eac90deb7ff6ed34fbdbc1efa3b7d4e654002d8e662855a75e661202ffcb0c",
+      "updatedAt": "2026-12-07 18:07:21",
+      "price": "¥690"
+    },
+    {
+      "slot": 1,
+      "name": "Acacia ・ アカシア",
+      "category": "衣装",
+      "avatar": "瑞希対応",
+      "shop": "Rayleonard Collection",
+      "boothUrl": "https://booth.pm/ja/items/9318124",
+      "imageUrl": "https://mizukifanclub.github.io/mizuki-world-data/images/slot_0001.jpg",
+      "sourceImageUrl": "https://booth.pximg.net/c/620x620/f1298a91-d282-4c6d-b95a-cac4a1751a23/i/9318124/bb1b9ae3-7b69-4a51-a223-557b6f92c5a1_base_resized.jpg",
+      "imageRevision": "2fa6f5743695211634d806b584c414174786d235a0723ad473e95237b5e69772",
+      "updatedAt": "2026-12-07 18:07:21",
+      "price": "¥980"
+    },
+    {
+      "slot": 2,
       "name": "Dear Voyage — Promise【複数アバター対応】 #RATO_SHOP",
       "category": "衣装",
       "avatar": "共通素体",
       "shop": "RATO SHOP",
       "boothUrl": "https://booth.pm/ja/items/9305156",
-      "imageUrl": "https://mizukifanclub.github.io/mizuki-world-data/images/slot_0000.jpg",
+      "imageUrl": "https://mizukifanclub.github.io/mizuki-world-data/images/slot_0002.jpg",
       "sourceImageUrl": "https://booth.pximg.net/c/620x620/3703e4fa-9b83-4ed2-a58e-bf25abaf9768/i/9305156/65ddb1a2-b821-4993-aff2-dc588aad01c9_base_resized.jpg",
       "imageRevision": "abea63d2555739fdbb7005cae29804661295e45424a66edd9da332071c2c562c",
       "updatedAt": "2026-12-07 6:02:42",
       "price": "¥1,900"
+    },
+    {
+      "slot": 3,
+      "name": "🎉12/09 17:00 OPEN🎉【PB】🎄Velvet_Noël🎀【15Avatars】",
+      "category": "衣装",
+      "avatar": "瑞希対応",
+      "shop": "#Relee",
+      "boothUrl": "https://booth.pm/ja/items/9280373",
+      "imageUrl": "https://mizukifanclub.github.io/mizuki-world-data/images/slot_0003.jpg",
+      "sourceImageUrl": "https://booth.pximg.net/c/620x620/15cc881b-a9a5-4bc0-9452-03d16e55fb89/i/9280373/552720c9-dbae-4491-abd8-4dbe289c58f2_base_resized.jpg",
+      "imageRevision": "d006f404e164619b53b15c8468e1123cf61561b22c77e148e91514c81526469b",
+      "updatedAt": "2026-12-07 18:07:21",
+      "price": "¥850"
+    },
+    {
+      "slot": 4,
+      "name": "【🎉12/9 17時発売予定】LadyModeHair【11Avatar対応】【VRC想定】",
+      "category": "髪型",
+      "avatar": "非対応",
+      "shop": "POTATO CLOSET",
+      "boothUrl": "https://booth.pm/ja/items/8579409",
+      "imageUrl": "https://mizukifanclub.github.io/mizuki-world-data/images/slot_0004.jpg",
+      "sourceImageUrl": "https://booth.pximg.net/c/620x620/3cafeb43-5a51-4b8b-b815-0102fd42dd0f/i/8579409/b895c1be-0a8c-4346-84eb-171d5d4cad9a_base_resized.jpg",
+      "imageRevision": "65b9b74e26db3ce663b78efa902d7cea1a2e462c8ed335b0f3b14ccf6ed9a856",
+      "updatedAt": "2026-12-07 18:07:21",
+      "price": "¥ 500~"
     }
   ]
 }
